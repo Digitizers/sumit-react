@@ -234,6 +234,10 @@ The browser-side API surface (`OfficeGuy.Payments.CreateToken` and the `og-*` fo
 
 ---
 
+## Built by Digitizer
+
+This project is built and maintained by [Digitizer](https://www.digitizer.studio/vibe-coding-ecommerce-sumit/).
+
 ## License
 
 [MIT](LICENSE)
